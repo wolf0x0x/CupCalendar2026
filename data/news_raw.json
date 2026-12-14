@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T21:09:54.869Z",
+  "fetchedAt": "2026-12-14T13:26:51.054Z",
   "errors": [
     {
       "source": "FIFA",
@@ -14,19 +14,19 @@
       "title": "FIFA official 2026 World Cup hub tracks fixtures, venues, and tournament updates",
       "summary": "Use the official FIFA tournament hub as the editorial reference for schedule, venue, and competition updates.",
       "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026",
-      "time": "2026-12-13",
+      "time": "2026-12-14",
       "id": "7fe8fccd9cc257e7fb32b9d2801e2ebf",
       "titleHash": "037f1c92d70bad39a68fc17d115ae8ab"
     },
     {
-      "id": "a58e82e3b22fd34e2e6f8ff99b9cc7ef",
+      "id": "884c3be186b7d904767eef902c24834f",
       "source": "The Guardian",
       "tag": "RSS",
-      "title": "England to follow Tuchel template at Women’s World Cup base in Brazil",
-      "summary": "<ul><li><p>Lionessess squad will fly out to games from single venue</p></li><li><p>Camp close to Rio de Janeiro identified as first preference</p></li></ul><p>England Women will follow the travel blueprint of Thomas Tuchel’s 2026 World Cup campaign by basing themselves at a single venue throughout the World Cup and flying to their matches next summer.</p><p>A delegation of Football Association staff stayed in Brazil after <a href=\"https://www.theguardian.com/football/2026/dec/11/womens-world-cup-2027-draw-england-denmark-ireland-usa-spain\">Friday’s draw</a> to conduct visits of hotels and training facilities, with their initial preference understood to be for a base camp close to Rio de Janeiro. England were handed group games in the Maracanã, São Paulo and Belo Horizonte when the match schedule was confirmed on Saturday. All three cities are in the south-east of Brazil with flight times between them about one hour and a maximum distance of 400 miles. England will return to São Paulo for the last 16 if they win Group B.</p> <a href=\"https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil\">Continue reading...</a>",
-      "url": "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil",
-      "time": "2026-12-12",
-      "titleHash": "0038bf3e3775e5f02bb776e3ce85c731"
+      "title": "Netflix’s paywall World Cups in the US push soccer further into the realm of luxury | Leander Schaerlaeckens",
+      "summary": "<p>American viewers will have to pay to watch the men’s and women’s tournaments until at least 2034. Fifa no longer seems to care about the growth of the game</p><p>The 2026 World Cup final drew more than 66 million viewers in the United States, between the English- and Spanish-language broadcasts. That’s because it aired on the Fox network, which some 120 million American households receive, and Telemundo, which enters 96% of Hispanic homes.</p><p>Crucially, Fox and Telemundo are available for free with a TV antenna, which around 20% of American households still use.</p><p><em>Leander Schaerlaeckens is the author of The Long Game: US Men’s Soccer and Its Savage, Four-Decade Journey to the Top, or Thereabouts, <a href=\"https://www.penguinrandomhouse.com/books/722130/the-long-game-by-leander-schaerlaeckens/\">which is out now</a>. He teaches at Marist University.</em></p> <a href=\"https://www.theguardian.com/football/2026/dec/14/world-cup-broadcast-rights-us-netflix-fox\">Continue reading...</a>",
+      "url": "https://www.theguardian.com/football/2026/dec/14/world-cup-broadcast-rights-us-netflix-fox",
+      "time": "2026-12-14",
+      "titleHash": "e77515bf07ca52d72b938ff78cb6b3be"
     }
   ]
 }
