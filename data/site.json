@@ -6041,7 +6041,7 @@
   },
   "contentSync": {
     "provider": "rss+translation-cache",
-    "fetchedAt": "2026-12-27T12:55:12.648Z",
+    "fetchedAt": "2026-12-27T19:30:42.915Z",
     "newsItems": 2,
     "translationQueue": 12,
     "errors": [
