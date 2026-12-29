@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T06:40:50.712Z",
+  "fetchedAt": "2026-12-29T17:01:16.104Z",
   "errors": [
     {
       "source": "FIFA",
@@ -19,14 +19,24 @@
       "titleHash": "037f1c92d70bad39a68fc17d115ae8ab"
     },
     {
-      "id": "87031a3b324e2a4d8fb6f79f88a4d44c",
+      "id": "2b20b93738165878bed0ac459868c768",
       "source": "The Guardian",
       "tag": "RSS",
-      "title": "Spain’s Luis de la Fuente: ‘I don’t believe in luck – that’s a word the mediocre use’ | Sid Lowe",
+      "title": "Donnarumma’s yips leaves reluctant Maresca with no choice but to act | John Brewin",
+      "summary": "<p>Having initially defended his goalkeeper, Manchester City manager cannot allow his error-strewn run to continue</p><p>Gianluigi Donnarumma’s dose of the goalkeeping yips throws up a series of questions. First, just who is Gerónimo Rulli, the backup Manchester City keeper in line to replace the Italian? Anyone asking may recognise a familiar face, even if they have not caught his appearances in the Carabao Cup this season. He was an unused member of Argentina’s squads, an active chorus-line member, at the 2022 and 2026 World Cups. The proverbial “safe pair of hands” in the view of&nbsp;Lionel Scaloni, who entrusted Rulli with a couple of qualifying appearances in 2025.</p><p>In his second spell at City, having been on the books in Pep Guardiola’s first season though loaned to Real Sociedad, Rulli has been the toast of the club’s supporters before. The La&nbsp;Plata‑born Rulli was the Villarreal goalkeeper who scored the decisive penalty and saved David De Gea’s spot-kick <a href=\"https://www.theguardian.com/football/2021/may/26/villarreal-manchester-united-europa-league-final-2021-match-report\">when Manchester United were beaten in the 2021 Europa League final</a>, which ended with an 11-10 shootout&nbsp;in Gdansk. “I’d lost count,” he said&nbsp;later.</p> <a href=\"https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca\">Continue reading...</a>",
+      "url": "https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca",
+      "time": "2026-12-29",
+      "titleHash": "fe66e59d9c49cabb308c2b3ba083d0e3"
+    },
+    {
+      "id": "776916e18074e9b6c120d38b4a334848",
+      "source": "The Guardian",
+      "tag": "RSS",
+      "title": "Spain’s Luis de la Fuente: ‘I don’t believe in luck – that’s a word the mediocre use’",
       "summary": "<p>In 2013 a tiny newspaper advert set the then-unemployed coach on the path that culminated in glory at the 2026 World Cup</p><p>On a cold, bright morning at the end of the best year of their lives, Luis&nbsp;de&nbsp;la&nbsp;Fuente strolls across the grass, past the six kilos of gold brought back from America and towards the offices where he has worked since a chance encounter&nbsp;over breakfast more than a decade&nbsp;ago.</p><p>In the doorway an old friend appears, there when it all began and back to visit. Spain’s coach, <a href=\"https://%20www.theguardian.com/football/2026/jul/20/a-big-red-speaker-louis-vuitton-trophy-trunks-and-a-tattoo-bet-how-spain-celebrated-world-cup-win\">champion of the world</a>, sees him, sings his name and, arms wide as his smile, sinks <a href=\"https://%20www.theguardian.com/football/2026/oct/05/santi-denia-anthony-gordon-lamine-yamal-england-czechia\">Santi Denia</a> into a big embrace. Through and right, into a reception room, there are hugs for everyone, a joke about something or other and a laugh about everything and nothing.</p> <a href=\"https://www.theguardian.com/football/2026/dec/28/spain-head-coach-luis-de-la-fuente-football-interview\">Continue reading...</a>",
       "url": "https://www.theguardian.com/football/2026/dec/28/spain-head-coach-luis-de-la-fuente-football-interview",
       "time": "2026-12-28",
-      "titleHash": "f14e465fe1a7c841b54049600043d295"
+      "titleHash": "4ba47e7105502dd039731a8bba35f6ed"
     },
     {
       "id": "830264e46450c0fc9191674a0cbcf64b",
