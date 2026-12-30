@@ -5965,7 +5965,7 @@
       "title": "FIFA official 2026 World Cup hub tracks fixtures, venues, and tournament updates",
       "summary": "Use the official FIFA tournament hub as the editorial reference for schedule, venue, and competition updates.",
       "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026",
-      "time": "2026-12-29",
+      "time": "2026-12-30",
       "translations": {
         "es": {
           "title": "FIFA official 2026 World Cup hub tracks fixtures, venues, and tournament updates",
@@ -5990,6 +5990,40 @@
         "zh": {
           "title": "FIFA official 2026 World Cup hub tracks fixtures, venues, and tournament updates",
           "summary": "Use the official FIFA tournament hub as the editorial reference for schedule, venue, and competition updates."
+        }
+      }
+    },
+    {
+      "source": "ESPN",
+      "tag": "RSS",
+      "title": "How USMNT's McGlynn bounced back after 'worst day of my life' World Cup snub",
+      "summary": "Midfielder Jack McGlynn missed out on the USMNT's 2026 World Cup squad, but he tells ESPN how a move to Stoke City has reinvigorated his career.",
+      "url": "https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship",
+      "time": "2026-12-27",
+      "translations": {
+        "es": {
+          "title": "How USMNT's McGlynn bounced back after 'worst day of my life' World Cup snub",
+          "summary": "Midfielder Jack McGlynn missed out on the USMNT's 2026 World Cup squad, but he tells ESPN how a move to Stoke City has reinvigorated his career."
+        },
+        "pt": {
+          "title": "How USMNT's McGlynn bounced back after 'worst day of my life' World Cup snub",
+          "summary": "Midfielder Jack McGlynn missed out on the USMNT's 2026 World Cup squad, but he tells ESPN how a move to Stoke City has reinvigorated his career."
+        },
+        "fr": {
+          "title": "How USMNT's McGlynn bounced back after 'worst day of my life' World Cup snub",
+          "summary": "Midfielder Jack McGlynn missed out on the USMNT's 2026 World Cup squad, but he tells ESPN how a move to Stoke City has reinvigorated his career."
+        },
+        "de": {
+          "title": "How USMNT's McGlynn bounced back after 'worst day of my life' World Cup snub",
+          "summary": "Midfielder Jack McGlynn missed out on the USMNT's 2026 World Cup squad, but he tells ESPN how a move to Stoke City has reinvigorated his career."
+        },
+        "ja": {
+          "title": "How USMNT's McGlynn bounced back after 'worst day of my life' World Cup snub",
+          "summary": "Midfielder Jack McGlynn missed out on the USMNT's 2026 World Cup squad, but he tells ESPN how a move to Stoke City has reinvigorated his career."
+        },
+        "zh": {
+          "title": "How USMNT's McGlynn bounced back after 'worst day of my life' World Cup snub",
+          "summary": "Midfielder Jack McGlynn missed out on the USMNT's 2026 World Cup squad, but he tells ESPN how a move to Stoke City has reinvigorated his career."
         }
       }
     },
@@ -6109,8 +6143,8 @@
   },
   "contentSync": {
     "provider": "rss+translation-cache",
-    "fetchedAt": "2026-12-29T23:18:40.803Z",
-    "newsItems": 4,
+    "fetchedAt": "2026-12-30T05:45:53.019Z",
+    "newsItems": 5,
     "translationQueue": 18,
     "errors": [
       {

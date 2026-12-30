@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T23:18:40.803Z",
+  "fetchedAt": "2026-12-30T05:45:53.019Z",
   "errors": [
     {
       "source": "FIFA",
@@ -14,9 +14,19 @@
       "title": "FIFA official 2026 World Cup hub tracks fixtures, venues, and tournament updates",
       "summary": "Use the official FIFA tournament hub as the editorial reference for schedule, venue, and competition updates.",
       "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026",
-      "time": "2026-12-29",
+      "time": "2026-12-30",
       "id": "7fe8fccd9cc257e7fb32b9d2801e2ebf",
       "titleHash": "037f1c92d70bad39a68fc17d115ae8ab"
+    },
+    {
+      "id": "bd558971fdf752cd63f489bfd4ee1392",
+      "source": "ESPN",
+      "tag": "RSS",
+      "title": "How USMNT's McGlynn bounced back after 'worst day of my life' World Cup snub",
+      "summary": "Midfielder Jack McGlynn missed out on the USMNT's 2026 World Cup squad, but he tells ESPN how a move to Stoke City has reinvigorated his career.",
+      "url": "https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship",
+      "time": "2026-12-27",
+      "titleHash": "ba6cdadd32adddd2281477d9832d7ca3"
     },
     {
       "id": "776916e18074e9b6c120d38b4a334848",
