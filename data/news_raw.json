@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T06:08:57.031Z",
+  "fetchedAt": "2027-01-01T17:13:29.665Z",
   "errors": [
     {
       "source": "FIFA",
@@ -19,6 +19,16 @@
       "titleHash": "037f1c92d70bad39a68fc17d115ae8ab"
     },
     {
+      "id": "2b44ef1a6db05aef53ae4eefc8f2a9a0",
+      "source": "The Guardian",
+      "tag": "RSS",
+      "title": "Guardian Footballer of the Year Vozinha: ‘I always felt I would make it one day’",
+      "summary": "<p>The Cape Verde goalkeeper looks back on achieving worldwide fame at the World Cup after more than 20 years of hard work</p><p><em>The <a href=\"https://www.theguardian.com/football/guardian-footballer-of-the-year\">Guardian Footballer of the Year</a> is an award given to a player who has done something remarkable, whether by overcoming adversity, helping others or setting a sporting example by acting with exceptional honesty.</em></p><p>Spain are putting pressure on Cape Verde in their opening game of the 2026 World Cup. The clock is ticking towards the 47th minute of the first half and Aymeric Laporte is certain he is about to give Spain the lead after directing his header towards the far post. It seems impossible to stop. But, then, across the goal scampers a 40-year-old goalkeeper who produces a finger-top save to deny the centre-back.</p> <a href=\"https://www.theguardian.com/football/2027/jan/01/guardian-footballer-of-the-year-vozinha-cape-verde-colo-colo-interview\">Continue reading...</a>",
+      "url": "https://www.theguardian.com/football/2027/jan/01/guardian-footballer-of-the-year-vozinha-cape-verde-colo-colo-interview",
+      "time": "2027-01-01",
+      "titleHash": "26b759fa532c45c4802819314c7fc260"
+    },
+    {
       "id": "776916e18074e9b6c120d38b4a334848",
       "source": "The Guardian",
       "tag": "RSS",
@@ -27,16 +37,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/28/spain-head-coach-luis-de-la-fuente-football-interview",
       "time": "2026-12-28",
       "titleHash": "4ba47e7105502dd039731a8bba35f6ed"
-    },
-    {
-      "id": "830264e46450c0fc9191674a0cbcf64b",
-      "source": "The Guardian",
-      "tag": "RSS",
-      "title": "In the US, the 2026 World Cup already feels like little more than a moment in time | Alexander Abnos",
-      "summary": "<p>I treasure the memories and mementos (even the dead grass), and I have to believe a cadre of new soccer fans was created, but their impact on the game in this country is hard to see just yet</p><p>I know, logically, that the 2026 World Cup happened. Memories remain – of watching England v Mexico in a crowded bar in a raucous Pioneer Square, Seattle; of Country Roads; of writing and podcasting and all the uncomfortable and stressful places I did so; of excitedly fielding questions about soccer from friends who had never been interested in it before. I have a large and outstanding time debt to my family that I’m still in the process of paying off.</p><p>There are tangible markers, too – gigabytes of pictures and video, my credential, a Trionda mini-ball I got for my two-year-old. I have tiny clumps of grass from the fields at Seattle Stadium, BC Place and New York/New Jersey Stadium, all gathered after the last game in each venue, all sitting in tiny Ziploc bags on my dresser, labeled accordingly, long past turning brown.</p> <a href=\"https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time\">Continue reading...</a>",
-      "url": "https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time",
-      "time": "2026-12-28",
-      "titleHash": "e0f63f9e61857430130b4dbc8ddaedc5"
     }
   ]
 }
